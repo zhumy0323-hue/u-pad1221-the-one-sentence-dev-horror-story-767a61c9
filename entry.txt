@@ -1,0 +1,1 @@
+I deployed to production on Friday evening, the database had no backup, and the only person who knew the rollback password was already on a plane.
